@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/wework
+    username: postgres
+    password: postgres
+
+storage:
+  s3:
+    endpoint: http://localhost:9000
+
+logging:
+  level:
+    org.dromara.wework: DEBUG
+    org.hibernate.SQL: DEBUG

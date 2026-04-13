@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/wework
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+
+storage:
+  s3:
+    endpoint: http://minio:9000
+
+logging:
+  level:
+    org.dromara.wework: INFO
+    org.hibernate.SQL: WARN

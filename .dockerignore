@@ -1,0 +1,9 @@
+.git
+.idea
+.mvn
+target/
+*.md
+.env
+*.pem
+.DS_Store
+.sisyphus/
